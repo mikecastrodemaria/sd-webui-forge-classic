@@ -197,6 +197,7 @@ The name "Forge" is inspired by "Minecraft Forge". This project aims to become t
 
 - `--model-ref`: Points to a central `models` folder that contains all your models
     - said folder should contain subfolders like `Stable-diffusion`, `Lora`, `VAE`, `ESRGAN`, etc.
+- or use mklink /D Stable-diffusio "C:\path\to\automatic1111\models\Stable-diffusion", etc.
 
 > [!Important]
 > This simply **replaces** the `models` folder, rather than adding on top of it
@@ -242,6 +243,13 @@ The name "Forge" is inspired by "Minecraft Forge". This project aims to become t
     uv venv venv --python 3.11 --seed
     ```
 - Add the `--uv` flag to `webui-user.bat`
+- .\venv\Scripts\Activate or source venv/bin/activate
+- pip install --upgrade pip
+- pip install -r requirements.txt
+- pip install gradio gradio_rangeslider
+- if GTX 4x or 5x maybe useful to do
+    - pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128
+- .\webui-user.bat or python launch.py
 
 </details>
 
